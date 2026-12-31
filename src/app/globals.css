@@ -1,0 +1,268 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-parchment: #f4ede0;
+    --bg-linen: #efe5d3;
+    --ink: #1e1814;
+    --ink-muted: #574c43;
+    --terracotta: #9c3219;
+    --terracotta-dark: #7d2611;
+    --brass: #9a7b3e;
+    --border-warm: #cbbba0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 76px;
+  }
+
+  body {
+    background-color: var(--bg-parchment);
+    background-image: radial-gradient(
+      ellipse at 50% 0%,
+      rgba(250, 245, 235, 0.65) 0%,
+      transparent 72%
+    );
+    color: var(--ink);
+    font-family: var(--font-body), Georgia, serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display), Georgia, serif;
+  }
+}
+
+/* Native <details> accordion polish */
+details > summary {
+  list-style: none;
+}
+
+details > summary::-webkit-details-marker {
+  display: none;
+}
+
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    translate: 0 14px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+@keyframes drawerSlide {
+  from {
+    opacity: 0;
+    translate: 0 -8px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+@keyframes headerElevate {
+  from {
+    box-shadow: 0 0 0 rgba(30, 24, 20, 0);
+  }
+  to {
+    box-shadow: 0 10px 26px -14px rgba(30, 24, 20, 0.28);
+  }
+}
+
+@keyframes slowSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes emberGlow {
+  0%,
+  100% {
+    opacity: 0.42;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.78;
+    transform: scale(1.06);
+  }
+}
+
+@keyframes flameSway {
+  0%,
+  100% {
+    transform: rotate(-2deg) scale(1);
+  }
+  50% {
+    transform: rotate(2.5deg) scale(1.07);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .heritage-stamp-ring {
+    animation: slowSpin 22s linear infinite;
+  }
+
+  .ember-glow {
+    animation: emberGlow 5.5s ease-in-out infinite;
+  }
+
+  .flame-sway {
+    transform-origin: bottom center;
+    animation: flameSway 3.2s ease-in-out infinite;
+  }
+
+  .hero-enter {
+    animation: heroFadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  .reveal-item {
+    opacity: 0;
+    translate: 0 16px;
+    transition:
+      opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+      translate 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .reveal-item.is-visible {
+    opacity: 1;
+    translate: 0 0;
+  }
+
+  @supports ((animation-timeline: scroll()) and (animation-range: 0% 100%)) {
+    .header-scroll-elevate {
+      animation: headerElevate auto linear both;
+      animation-timeline: scroll(block root);
+      animation-range: 0px 120px;
+    }
+  }
+
+  @view-transition {
+    navigation: auto;
+  }
+
+  /* Smooth <details> accordion motion (progressive enhancement) */
+  :root {
+    interpolate-size: allow-keywords;
+  }
+
+  details::details-content {
+    block-size: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition:
+      block-size 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+      opacity 0.28s ease,
+      content-visibility 0.32s allow-discrete;
+  }
+
+  details[open]::details-content {
+    block-size: auto;
+    opacity: 1;
+  }
+
+  .menu-filter-fade {
+    animation: heroFadeUp 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  /* Tactile terracotta CTA lift & subtle warm sheen */
+  .btn-terracotta {
+    position: relative;
+    overflow: hidden;
+    transition:
+      background-color 0.2s ease,
+      transform 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+      box-shadow 0.25s ease;
+  }
+
+  .btn-terracotta::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      110deg,
+      transparent 30%,
+      rgba(255, 245, 230, 0.18) 50%,
+      transparent 70%
+    );
+    transform: translateX(-120%);
+    transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    pointer-events: none;
+  }
+
+  .btn-terracotta:hover {
+    transform: translateY(-1px);
+  }
+
+  .btn-terracotta:hover::after {
+    transform: translateX(120%);
+  }
+
+  .btn-terracotta:active {
+    transform: translateY(0) scale(0.98);
+  }
+}
+
+/* Native <dialog> top-layer lightbox transition */
+dialog.photo-lightbox {
+  opacity: 0;
+  transition-property: opacity, transform, display, overlay;
+  transition-duration: 0.28s;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  transition-behavior: allow-discrete;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  dialog.photo-lightbox {
+    transform: scale(0.94);
+  }
+}
+
+dialog.photo-lightbox[open] {
+  opacity: 1;
+
+  @starting-style {
+    opacity: 0;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    transform: scale(1);
+
+    @starting-style {
+      transform: scale(0.94);
+    }
+  }
+}
+
+dialog.photo-lightbox::backdrop {
+  background-color: rgba(14, 10, 8, 0);
+  transition-property: background-color, display, overlay;
+  transition-duration: 0.28s;
+  transition-timing-function: ease-out;
+  transition-behavior: allow-discrete;
+}
+
+dialog.photo-lightbox[open]::backdrop {
+  background-color: rgba(14, 10, 8, 0.78);
+
+  @starting-style {
+    background-color: rgba(14, 10, 8, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  dialog.photo-lightbox,
+  dialog.photo-lightbox::backdrop {
+    transition-duration: 0.1s;
+  }
+}
