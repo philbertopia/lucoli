@@ -47,7 +47,7 @@ export function OrderingComparison({
                 isDark ? "text-[#c8a96e]" : "text-[#9c3219]"
               }`}
             >
-              I · Takeout Pickup Only
+              Pies for Pickup Only
             </p>
             <span
               className={`px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-[0.14em] ${
@@ -63,9 +63,6 @@ export function OrderingComparison({
           <h3 className={`mt-2 font-serif text-2xl font-bold ${titleColor}`}>
             Call {SITE.phone.display}
           </h3>
-          <p className={`mt-1 text-xs italic ${mutedColor}`}>
-            Best when picking up in Red Hook—no delivery by phone.
-          </p>
 
           <ul
             className={`mt-4 space-y-2.5 border-t border-dotted ${dividerColor} pt-4 text-sm ${bodyColor}`}
