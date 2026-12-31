@@ -197,7 +197,7 @@ export default function StoryPage() {
                 />
                 <div>
                   <dt className="font-serif text-base font-bold text-[#1e1814]">
-                    Daily Hand-Pressed Mozzarella
+                    Daily Hand-Pulled Mozzarella
                   </dt>
                   <dd className="mt-0.5 text-sm italic leading-relaxed text-[#574c43]">
                     Fresh dairy-farm curds salted and blended with basil or

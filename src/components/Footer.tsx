@@ -15,7 +15,7 @@ export function Footer() {
             Forno a Legna · Est. {SITE.foundedYear}
           </p>
           <p className="mt-4 text-sm leading-relaxed text-[#b4a798]">
-            Old-world wood-fired brick oven pizza, daily hand-pressed
+            Old-world wood-fired brick oven pizza, daily hand-pulled
             mozzarella, signature folded Lucolis, and vegan tahini pies in Red
             Hook, New York.
           </p>

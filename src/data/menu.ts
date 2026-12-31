@@ -75,7 +75,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: "folded",
     price: "$20.00",
     description:
-      "Folded brick-oven personal pie filled with savory sausage, peppers, daily hand-pressed mozzarella, and tomato sauce.",
+      "Folded brick-oven personal pie filled with savory sausage, peppers, daily hand-pulled mozzarella, and tomato sauce.",
     dietary: ["Signature"],
     featured: true,
     image: "/images/lucoli-sausage-herb-brick-oven-pie.jpg",
@@ -179,7 +179,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: "pies",
     price: "$16.00",
     description:
-      "Ultra-thin brick-oven personal pie topped with slow-roasted tomato sauce, daily hand-pressed mozzarella, and extra-virgin olive oil.",
+      "Ultra-thin brick-oven personal pie topped with slow-roasted tomato sauce, daily hand-pulled mozzarella, and extra-virgin olive oil.",
     dietary: ["Vegetarian"],
     featured: true,
     image: "/images/lucoli-margherita-wooden-peel-red-hook.jpg",

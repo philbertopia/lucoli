@@ -12,7 +12,7 @@ const PRAISE_HIGHLIGHTS = [
   {
     topic: "Daily House Mozzarella",
     quote:
-      "Hand-pressed fresh every morning from dairy-farm curds—rich, milky, and delicately salted with fresh herbs.",
+      "Hand-pulled fresh every morning from dairy-farm curds—rich, milky, and delicately salted with fresh herbs.",
     source: "Google & Slice Reviews",
   },
   {

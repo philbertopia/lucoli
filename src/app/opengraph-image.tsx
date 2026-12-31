@@ -88,7 +88,7 @@ export default function OpenGraphImage() {
               lineHeight: 1.4,
             }}
           >
-            Paper-thin crusts, daily hand-pressed mozzarella, slow-roasted
+            Paper-thin crusts, daily hand-pulled mozzarella, slow-roasted
             tomato sauce, signature folded Lucolis &amp; dedicated vegan tahini
             pies.
           </div>

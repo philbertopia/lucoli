@@ -48,7 +48,7 @@ export const FAQ_ITEMS: FaqItem[] = [
     category: "food",
     question: 'What is a folded "Lucoli" pizza?',
     answer:
-      "A Lucoli is our signature wood-fired personal pie folded in half like an artisanal pizza sandwich—sealing in daily hand-pressed mozzarella, slow-roasted tomato sauce (or tahini for vegan varieties), and fresh toppings inside a blistered, paper-thin crust.",
+      "A Lucoli is our signature wood-fired personal pie folded in half like an artisanal pizza sandwich—sealing in daily hand-pulled mozzarella, slow-roasted tomato sauce (or tahini for vegan varieties), and fresh toppings inside a blistered, paper-thin crust.",
   },
   {
     id: "vegan-options",

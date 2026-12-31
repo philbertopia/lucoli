@@ -7,7 +7,7 @@ import { Pause, Play } from "lucide-react";
 const HERO_SLIDES = [
   {
     src: "/images/lucoli-margherita-wooden-peel-red-hook.jpg",
-    alt: "Wood-fired thin-crust Margherita pizza with daily hand-pressed mozzarella and slow-roasted tomato sauce on a wooden peel at Lucoli in Red Hook, NY",
+    alt: "Wood-fired thin-crust Margherita pizza with daily hand-pulled mozzarella and slow-roasted tomato sauce on a wooden peel at Lucoli in Red Hook, NY",
     caption: "Daily Fresh Mozzarella & Slow-Roasted Sauce",
   },
   {

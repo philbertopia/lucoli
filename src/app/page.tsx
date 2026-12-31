@@ -75,7 +75,7 @@ export default function HomePage() {
               </h1>
 
               <p className="max-w-xl text-base leading-relaxed text-[#dfd5c7] sm:text-lg">
-                Paper-thin crusts, daily hand-pressed mozzarella, slow-roasted
+                Paper-thin crusts, daily hand-pulled mozzarella, slow-roasted
                 tomato sauce, and signature folded &ldquo;Lucolis&rdquo;—baked
                 inside owner{" "}
                 <strong className="font-semibold text-white">
@@ -156,7 +156,7 @@ export default function HomePage() {
                 Daily Fresh Mozzarella
               </div>
               <p className="mt-1 text-xs italic text-[#b4a798]">
-                Hand-pressed every morning
+                Hand-pulled every morning
               </p>
             </div>
             <div>
@@ -209,7 +209,7 @@ export default function HomePage() {
                 Crafted the Old-World Way
               </h2>
               <p className="mt-2 text-sm italic text-[#574c43] sm:text-base">
-                Forty years of masonry craft, daily hand-pressed mozzarella, and
+                Forty years of masonry craft, daily hand-pulled mozzarella, and
                 wood-fired flavor.
               </p>
             </div>

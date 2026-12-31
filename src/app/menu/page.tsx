@@ -71,7 +71,7 @@ export default function MenuPage() {
               </h1>
               <p className="mt-3 text-base italic leading-relaxed text-[#dfd5c7]">
                 Baked to order on handcrafted masonry stone with daily
-                hand-pressed mozzarella and slow-roasted tomato sauce.
+                hand-pulled mozzarella and slow-roasted tomato sauce.
               </p>
             </div>
 

@@ -4,7 +4,7 @@ export const SITE = {
   domain: "https://www.lucoliredhook.com",
   tagline: "Wood-Fired Brick Oven Pizza in Red Hook, NY",
   description:
-    "Artisanal thin-crust brick oven pizza, daily hand-pressed mozzarella, signature folded Lucolis, and dedicated vegan tahini pies in Red Hook, NY. Open Thu–Sun 3–8 PM for takeout.",
+    "Artisanal thin-crust brick oven pizza, daily hand-pulled mozzarella, signature folded Lucolis, and dedicated vegan tahini pies in Red Hook, NY. Open Thu–Sun 3–8 PM for takeout.",
   owner: "Nobile Attie",
   foundedYear: 2014,
   address: {
